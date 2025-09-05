@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="">
+  <title>Atif Javed - Market Place</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="menu">
+      <input type="checkbox" id="check">
+      <div class="logo"><a href="#">Atif Javed</a></div>
+      <ul>
+        <label class="btn cancel" for="check"><i class="fas fa-times"></i></label>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <label for="check" class="btn bars"><i class="fas fa-bars"></i></label>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>I'm, Atif Javed</h1>
+      <p>UI/UX Designer & Web Developer, passionate about crafting intuitive and visually 
+        engaging digital experiences. Let’s build something amazing together!</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">Get Started</a>
+        <a href="#" class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="logo.png" alt="Hero Image">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-text">
+        <h1>About Me</h1>
+        <p>
+          I'm a <strong>UI/UX Designer</strong> passionate about crafting intuitive and visually engaging 
+          digital experiences that bring ideas to life. My goal is to bridge creativity and functionality, 
+          designing interfaces that not only look stunning but also provide seamless user journeys.
+        </p>
+        <p>
+          Alongside design, I am also a <strong>Web Developer</strong> with a deep understanding of modern 
+          web technologies. From developing responsive websites to optimizing performance and accessibility, 
+          I enjoy building digital solutions that empower businesses and delight users.
+        </p>
+        <p>
+          Over the years, I’ve worked on projects ranging from sleek landing pages to fully functional web 
+          applications. Each project has strengthened my belief that great design paired with clean code 
+          is the key to meaningful digital experiences. I’m constantly exploring new design trends and 
+          development practices to stay ahead and deliver fresh, innovative work.
+        </p>
+        <p>
+          Beyond coding and design, I value collaboration and problem-solving. I thrive in team environments 
+          where ideas flow freely, and I believe that the best solutions emerge from combining diverse 
+          perspectives. Whether it’s creating wireframes, prototyping user flows, or writing efficient 
+          code, I approach every project with curiosity and dedication.
+        </p>
+      </div>
+    </div>
+  </section>  
+  
+  <!-- Stats Section -->
+<section class="stats">
+    <div class="stats-container">
+      <div class="stat-box">
+        <h2 class="counter" data-target="30">0</h2>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat-box">
+        <h2 class="counter" data-target="10">0</h2>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat-box">
+        <h2 class="counter" data-target="1">0</h2>
+        <p>Years Experience</p>
+      </div>
+    </div>
+  </section>
+
+ <!-- Projects Section -->
+<section class="projects" id="projects">
+  <h2 class="section-title">My Projects</h2>
+
+  <!-- Filter Buttons -->
+  <div class="filter-btns">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="paid">Paid</button>
+    <button class="filter-btn" data-filter="free">Free</button>
+  </div>
+
+  <!-- Projects Grid -->
+  <div class="projects-container" id="project-list">
+    <div class="project-card paid" 
+     data-img="chatbot.PNG" 
+     data-title="Chatbot - AtifGPT" 
+     data-desc="An advanced AI-powered chatbot built with TypeScript, React, Tailwind CSS, and Vue for hybrid app architecture. Designed to deliver smooth, real-time conversational experiences."
+     data-tech="TypeScript, Tailwind CSS, React, Vue"
+     data-live="https://atifgpt.vercel.app" 
+     data-github="https://github.com/atifjaved/atifgpt"
+     data-category="paid">
+
+  <div class="project-img">
+    <img src="chatbot.PNG" alt="Chatbot - AtifGPT">
+    <div class="overlay"><span>View Details</span></div>
+  </div>
+
+  <h3>Chatbot - AtifGPT</h3>
+  <p>AI-powered chatbot built with modern frameworks.</p>
+  <p>Paid Project</p>
+
+  <div class="tags">
+    <span>TypeScript</span>
+    <span>Tailwind CSS</span>
+    <span>React</span>
+    <span>Vue</span>
+  </div>
+
+  <button class="project-btn">View Project</button>
+</div>
+
+
+    <div class="project-card free" data-title="E-commerce UI"
+      data-desc="E-commerce user interface concept with shopping cart and checkout."
+      data-img="https://via.placeholder.com/800x500"
+      data-tech="React,Tailwind,Figma"
+      data-live="https://example.com"
+      data-github="https://github.com/example">
+      <div class="project-img">
+        <img src="https://via.placeholder.com/400x250" alt="Project 2">
+        <div class="overlay"><span>View Details</span></div>
+      </div>
+      <h3>E-commerce UI</h3>
+      <p>Free Project</p>
+      <div class="tags">
+        <span>React</span><span>Tailwind</span><span>Figma</span>
+      </div>
+      <button class="project-btn">View Project</button>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button id="prevBtn" disabled>Prev</button>
+    <button id="nextBtn">Next</button>
+  </div>
+</section>
+
+<!-- 🔹 Modal -->
+<div class="modal" id="projectModal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modal-img" src="" alt="Project Preview">
+    <h2 id="modal-title"></h2>
+    <p id="modal-desc"></p>
+    <div id="modal-tech" class="tags"></div>
+    <div class="modal-links">
+      <a id="modal-live" href="#" target="_blank">🌐 Live Demo</a>
+      <a id="modal-github" href="#" target="_blank">💻 GitHub</a>
+    </div>
+  </div>
+</div>
+
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    
+    <div class="contact-container">
+      <form class="contact-form">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="contact-btn">Send Message</button>
+      </form>
+      
+      <div class="contact-info">
+        <p><strong>Email:</strong> youremail@example.com</p>
+        <p><strong>Phone:</strong> +92 300 1234567</p>
+        <p><strong>Location:</strong> Lahore, Pakistan</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <div class="footer-about">
+        <h3>Atif Javed</h3>
+        <p>
+          I’m a UI/UX Designer & Web Developer, passionate about crafting intuitive 
+          and visually engaging digital experiences. Let’s build something amazing together!
+        </p>
+      </div>
+  
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-social">
+        <h4>Follow Me</h4>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/iatifjaved" data-tooltip="Instagram"><i class="fab fa-instagram" target="_blank"></i></a>
+          <a href="https://www.linkedin.com/in/iatifjaved" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in" target="_blank"></i></a>
+          <a href="https://www.behance.net/atifjaved9" data-tooltip="Behance"><i class="fab fa-behance" target="_blank"></i></a>
+          <a href="https://atifjvd.vercel.app" data-tooltip="Portfolio"><i class="fa-solid fa-globe" target="_blank"></i></a>
+        </div>
+        
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      <p>© 2025 Atif Javed | All Rights Reserved</p>
+    </div>
+  </footer>
+  
+  <script>
+    // Smooth scroll with easing
+    document.querySelectorAll('nav .menu ul a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+  
+        window.scrollTo({
+          top: targetElement.offsetTop - 60, // navbar height adjust
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+  
+  
+
+  <script src="script.js"></script>
+
+</body>
+</html>
